@@ -6,7 +6,7 @@ history is kept here.
 
 | Folder | Block | What it does |
 |---|---|---|
-| [`product-showcase-block`](product-showcase-block) | Product Showcase | Dynamic block that shows a chosen set of WooCommerce store products |
+| [`product-showcase-block`](product-showcase-block) | Product Showcase | Dynamic block that shows a chosen set of online store products |
 | [`mrs-products-grid`](mrs-products-grid) | MRS Products Grid | Shows products in a grid |
 | [`post-grid-block`](post-grid-block) | Sapphire Post Grid | Shows posts as a grid |
 | [`sundor-logo-carousel`](sundor-logo-carousel) | Sundor Logo Carousel | Logo carousel |
