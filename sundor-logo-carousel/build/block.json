@@ -1,0 +1,281 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "sndr-block/sndr-logo-carousel",
+  "version": "0.1.1",
+  "title": "Sundor Logo Carousel",
+  "category": "text",
+  "icon": "slides",
+  "description": "A simple Gutenberg form widget.",
+  "example": {},
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ]
+  },
+  "attributes": {
+    "uniqueId": {
+      "type": "string",
+      "default": ""
+    },
+    "frontendCss": {
+      "type": "string",
+      "default": ""
+    },
+    "sliderId": {
+      "type": "array",
+      "default": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    "autoPlay": {
+      "type": "boolean",
+      "default": true
+    },
+    "autoPlaySpeed": {
+      "type": "number",
+      "default": 3000
+    },
+    "infiniteLoop": {
+      "type": "boolean",
+      "default": true
+    },
+    "pauseOn": {
+      "type": "string",
+      "default": "Hover"
+    },
+    "enableTitle": {
+      "type": "boolean",
+      "default": true
+    },
+    "titleTag": {
+      "type": "string",
+      "default": "h4"
+    },
+    "sliderTitle": {
+      "type": "array",
+      "default": [
+        {
+          "id": "1",
+          "title": "First Title"
+        },
+        {
+          "id": "2",
+          "title": "Second Title"
+        },
+        {
+          "id": "3",
+          "title": "Third Title"
+        }
+      ]
+    },
+    "enableDescription": {
+      "type": "boolean",
+      "default": true
+    },
+    "descriptionTag": {
+      "type": "string",
+      "default": "p"
+    },
+    "sliderDescription": {
+      "type": "array",
+      "default": [
+        {
+          "id": "1",
+          "description": "First Description"
+        },
+        {
+          "id": "2",
+          "description": "Second Description"
+        },
+        {
+          "id": "3",
+          "description": "Third Description"
+        }
+      ]
+    },
+    "enableLogo": {
+      "type": "boolean",
+      "default": true
+    },
+    "sliderLogoImage": {
+      "type": "array",
+      "default": [
+        {
+          "id": "1",
+          "imgId": "",
+          "url": "",
+          "alt": ""
+        },
+        {
+          "id": "2",
+          "imgId": "",
+          "url": "",
+          "alt": ""
+        },
+        {
+          "id": "3",
+          "imgId": "",
+          "url": "",
+          "alt": ""
+        }
+      ]
+    },
+    "logoPosition": {
+      "type": "string",
+      "default": "above"
+    },
+    "targetLink": {
+      "type": "boolean",
+      "default": false
+    },
+    "linkFollow": {
+      "type": "boolean",
+      "default": false
+    },
+    "enableNavigationArrows": {
+      "type": "boolean",
+      "default": true
+    },
+    "enablePaginationDots": {
+      "type": "boolean",
+      "default": true
+    },
+    "slidePerView": {
+      "type": "number",
+      "default": 1
+    },
+    "slideSpaceBetween": {
+      "type": "number",
+      "default": 1
+    },
+    "sliderAlignment": {
+      "type": "string",
+      "default": "center"
+    },
+    "sliderBGColor": {
+      "type": "string",
+      "default": ""
+    },
+    "sliderTitleColor": {
+      "type": "string",
+      "default": ""
+    },
+    "sliderDesColor": {
+      "type": "string",
+      "default": ""
+    },
+    "navigationArrowColor": {
+      "type": "string",
+      "default": ""
+    },
+    "navigationArrowSize": {
+      "type": "number",
+      "default": 30
+    },
+    "paginationDotColor": {
+      "type": "string",
+      "default": ""
+    },
+    "desktopHide": {
+      "type": "boolean",
+      "default": false
+    },
+    "tabletHide": {
+      "type": "boolean",
+      "default": false
+    },
+    "mobileHide": {
+      "type": "boolean",
+      "default": false
+    },
+    "sliderMargin": {
+      "type": "object",
+      "default": {
+        "top": "0",
+        "left": "0",
+        "bottom": "0",
+        "right": "0"
+      }
+    },
+    "sliderPadding": {
+      "type": "object",
+      "default": {
+        "top": "0",
+        "left": "0",
+        "bottom": "0",
+        "right": "0"
+      }
+    },
+    "sliderBorder": {
+      "type": "object",
+      "default": {
+        "top": "0",
+        "left": "0",
+        "bottom": "0",
+        "right": "0"
+      }
+    },
+    "sliderBorderStyle": {
+      "type": "string",
+      "default": "none"
+    },
+    "sliderBorderColor": {
+      "type": "string",
+      "default": ""
+    },
+    "singleSlideBorder": {
+      "type": "object",
+      "default": {
+        "top": "0",
+        "left": "0",
+        "bottom": "0",
+        "right": "0"
+      }
+    },
+    "singleSlideBorderStyle": {
+      "type": "string",
+      "default": "none"
+    },
+    "singleSlideBorderColor": {
+      "type": "string",
+      "default": ""
+    },
+    "singleSlideMargin": {
+      "type": "object",
+      "default": {
+        "top": "0",
+        "left": "0",
+        "bottom": "0",
+        "right": "0"
+      }
+    },
+    "singleSlidePadding": {
+      "type": "object",
+      "default": {
+        "top": "0px",
+        "left": "0px",
+        "bottom": "0px",
+        "right": "0px"
+      }
+    },
+    "contentAlignment": {
+      "type": "string",
+      "default": "Top"
+    }
+  },
+  "textdomain": "sndr-logo-carousel",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}
