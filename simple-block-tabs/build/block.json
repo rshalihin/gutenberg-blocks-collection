@@ -1,0 +1,170 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "mrs-block/mrs-tabs-block",
+  "version": "0.1.0",
+  "title": "MRS Tabs Block",
+  "category": "mrs-block",
+  "icon": "table-row-after",
+  "description": "A simple block that displays multiple tabs in a row.",
+  "example": {},
+  "supports": {
+    "html": false
+  },
+  "textdomain": "mrs-tabs-block",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": "file:./view.js",
+  "attributes": {
+    "tabsName": {
+      "type": "string",
+      "default": "tabes"
+    },
+    "mrsActiveId": {
+      "type": "string",
+      "default": "1"
+    },
+    "tabsTitle": {
+      "type": "array",
+      "default": [
+        {
+          "id": "1",
+          "title": "tab1"
+        },
+        {
+          "id": "2",
+          "title": "tab2"
+        },
+        {
+          "id": "3",
+          "title": "tab3"
+        }
+      ]
+    },
+    "tabsContent": {
+      "type": "array",
+      "default": [
+        {
+          "id": "1",
+          "title": "",
+          "content": ""
+        },
+        {
+          "id": "2",
+          "title": "",
+          "content": ""
+        },
+        {
+          "id": "3",
+          "title": "",
+          "content": ""
+        }
+      ]
+    },
+    "tabHorizontal": {
+      "type": "boolean",
+      "default": false
+    },
+    "settingsPanelState": {
+      "type": "string",
+      "default": "general"
+    },
+    "tabHeadingTagName": {
+      "type": "string",
+      "default": "h4"
+    },
+    "contentTextAlignment": {
+      "type": "string",
+      "default": "left"
+    },
+    "tabsWidth": {
+      "type": "number",
+      "default": 620
+    },
+    "tabBtnType": {
+      "type": "string",
+      "default": "primary"
+    },
+    "tabBtnTextColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "tabBtnBgColor": {
+      "type": "string",
+      "default": "#007cba"
+    },
+    "tabBtnHoverTextColor": {
+      "type": "string",
+      "default": "#007cba"
+    },
+    "tabBtnHoverBgColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "tabBtnActiveTextColor": {
+      "type": "string",
+      "default": "#007cba"
+    },
+    "tabBtnActiveBgColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "tabContentColors": {
+      "type": "array",
+      "default": [
+        {
+          "id": "1",
+          "titleColor": "#000000",
+          "textColor": "#000000",
+          "bgColor": "#ffffff"
+        },
+        {
+          "id": "2",
+          "titleColor": "#000000",
+          "textColor": "#000000",
+          "bgColor": "#ffffff"
+        },
+        {
+          "id": "3",
+          "titleColor": "#000000",
+          "textColor": "#000000",
+          "bgColor": "#ffffff"
+        }
+      ]
+    },
+    "contentBorder": {
+      "type": "boolean",
+      "default": false
+    },
+    "contentBorderObj": {
+      "type": "object",
+      "default": {
+        "color": "#000000",
+        "style": "solid",
+        "width": "1px"
+      }
+    },
+    "contentBorderRadius": {
+      "type": "number",
+      "default": 0
+    },
+    "contentPadding": {
+      "type": "object",
+      "default": {
+        "top": "0px",
+        "right": "0px",
+        "bottom": "0px",
+        "left": "0px"
+      }
+    },
+    "responsiveConditions": {
+      "type": "object",
+      "default": {
+        "desktop": false,
+        "tablet": false,
+        "mobile": false
+      }
+    }
+  }
+}
