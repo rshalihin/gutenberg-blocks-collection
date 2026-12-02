@@ -1,0 +1,156 @@
+/*!***************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/style.scss ***!
+  \***************************************************************************************************************************************************************************************************************************************/
+.wp-block-mrs-team-members {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -10px;
+  margin-right: -10px;
+}
+.wp-block-mrs-team-members.has-1-columns .wp-block-mrs-team-member {
+  width: calc(100% / 1 - 20px);
+}
+.wp-block-mrs-team-members.has-2-columns .wp-block-mrs-team-member {
+  width: calc(100% / 2 - 20px);
+}
+.wp-block-mrs-team-members.has-3-columns .wp-block-mrs-team-member {
+  width: calc(100% / 3 - 20px);
+}
+.wp-block-mrs-team-members.has-4-columns .wp-block-mrs-team-member {
+  width: calc(100% / 4 - 20px);
+}
+.wp-block-mrs-team-members.has-5-columns .wp-block-mrs-team-member {
+  width: calc(100% / 5 - 20px);
+}
+.wp-block-mrs-team-members.has-6-columns .wp-block-mrs-team-member {
+  width: calc(100% / 6 - 20px);
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member {
+  margin: 10px;
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member.has-shadow-opacity-10 {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member.has-shadow-opacity-20 {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member.has-shadow-opacity-30 {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member.has-shadow-opacity-40 {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member.has-shadow-opacity-50 {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member.has-border-radius-10 {
+  border-radius: 10px;
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member.has-border-radius-20 {
+  border-radius: 20px;
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member.has-border-radius-30 {
+  border-radius: 30px;
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member.has-border-radius-40 {
+  border-radius: 40px;
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member.has-border-radius-50 {
+  border-radius: 50px;
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member h4 {
+  margin-top: 15px;
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member p {
+  margin-bottom: 8px;
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member h4 {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member p {
+  margin-top: 10px;
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member .mrs-team-members-social-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px -5px 0;
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member .mrs-team-members-social-links ul li {
+  display: inline-block;
+  margin: 5px;
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member .mrs-team-members-social-links ul li a {
+  text-decoration: none;
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member .mrs-team-members-social-links ul li a span.dashicon {
+  color: #4e4e4e;
+}
+.wp-block-mrs-team-members .wp-block-mrs-team-member .mrs-team-members-social-links ul li a:hover span.dashicon {
+  color: #000;
+}
+.wp-block-mrs-team-members.is-style-modern-block .wp-block-mrs-team-member {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  background-color: #ff894c;
+  padding-top: 34px;
+}
+.wp-block-mrs-team-members.is-style-modern-block .wp-block-mrs-team-member.has-shadow-opacity-10 {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+.wp-block-mrs-team-members.is-style-modern-block .wp-block-mrs-team-member.has-shadow-opacity-20 {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+.wp-block-mrs-team-members.is-style-modern-block .wp-block-mrs-team-member.has-shadow-opacity-30 {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+.wp-block-mrs-team-members.is-style-modern-block .wp-block-mrs-team-member.has-shadow-opacity-40 {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+}
+.wp-block-mrs-team-members.is-style-modern-block .wp-block-mrs-team-member.has-shadow-opacity-50 {
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+.wp-block-mrs-team-members.is-style-modern-block .wp-block-mrs-team-member.has-border-radius-10 {
+  border-radius: 10px;
+}
+.wp-block-mrs-team-members.is-style-modern-block .wp-block-mrs-team-member.has-border-radius-20 {
+  border-radius: 20px;
+}
+.wp-block-mrs-team-members.is-style-modern-block .wp-block-mrs-team-member.has-border-radius-30 {
+  border-radius: 30px;
+}
+.wp-block-mrs-team-members.is-style-modern-block .wp-block-mrs-team-member.has-border-radius-40 {
+  border-radius: 40px;
+}
+.wp-block-mrs-team-members.is-style-modern-block .wp-block-mrs-team-member.has-border-radius-50 {
+  border-radius: 50px;
+}
+.wp-block-mrs-team-members.is-style-modern-block .wp-block-mrs-team-member h4 {
+  margin-top: 15px;
+}
+.wp-block-mrs-team-members.is-style-modern-block .wp-block-mrs-team-member p {
+  margin-bottom: 8px;
+}
+.wp-block-mrs-team-members.is-style-modern-block .wp-block-mrs-team-member .mrs-team-members-img {
+  clip-path: circle(50% at 50% 50%);
+  width: 130px;
+  height: 130px;
+  margin: auto;
+}
+.wp-block-mrs-team-members.is-style-modern-block .wp-block-mrs-team-member .mrs-team-members-social-links ul {
+  text-align: center;
+}
+.wp-block-mrs-team-members.is-style-modern-block .wp-block-mrs-team-member .mrs-team-members-social-links ul li {
+  display: inline-block;
+  padding-bottom: 15px;
+}
+
+/*# sourceMappingURL=style-index.css.map*/
