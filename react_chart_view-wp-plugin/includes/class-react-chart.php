@@ -74,7 +74,7 @@ class React_Chart {
 			'react_chart_view_script',
 			'mrsReactChartView',
 			array(
-				'apiUrl' => home_url( '/wp-json' ),
+				'apiUrl' => untrailingslashit( rest_url() ),
 				'_nonce' => wp_create_nonce( 'mrs_react_chart_view_rest_api' ),
 			)
 		);
