@@ -6,7 +6,7 @@
 	"title": "Sundor Logo Carousel",
 	"category": "text",
 	"icon": "slides",
-	"description": "A simple Gutenberg form widget.",
+	"description": "A logo carousel block with autoplay, loop, navigation arrows and pagination dots.",
 	"example": {},
 	"supports": {
 		"html": false,

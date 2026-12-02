@@ -1,7 +1,7 @@
 {
 	"name": "mrs-form",
 	"version": "0.1.0",
-	"description": "A simple Gutenberg form widget.",
+	"description": "A logo carousel block with autoplay, loop, navigation arrows and pagination dots.",
 	"author": "The WordPress Contributors",
 	"license": "GPL-2.0-or-later",
 	"main": "build/index.js",

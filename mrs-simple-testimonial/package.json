@@ -1,7 +1,7 @@
 {
 	"name": "mrs-testimonial-block",
 	"version": "0.1.0",
-	"description": "Example block scaffolded with Create Block tool.",
+	"description": "A testimonial block with name, profession, quote and image.",
 	"author": "Md. Readush Shalihin",
 	"license": "GPL-2.0-or-later",
 	"main": "build/index.js",

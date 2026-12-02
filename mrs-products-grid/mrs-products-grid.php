@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       MRS Products Grid
- * Description:       A simple Gutenberg form widget.
+ * Description:       A WooCommerce products grid block with category filtering, sale badge, rating stars, price and add-to-cart button.
  * Requires at least: 6.1
  * Requires PHP:      7.3
  * Version:           0.1.0

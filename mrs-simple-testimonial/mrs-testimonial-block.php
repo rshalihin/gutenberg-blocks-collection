@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       Mrs Testimonial Block
- * Description:       Example block scaffolded with Create Block tool.
+ * Description:       A testimonial block with name, profession, quote and image.
  * Requires at least: 6.1
  * Requires PHP:      7.3
  * Version:           0.1.0

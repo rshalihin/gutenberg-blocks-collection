@@ -6,7 +6,7 @@
 	"title": "Mrs Testimonial Block",
 	"category": "widgets",
 	"icon": "smiley",
-	"description": "Example block scaffolded with Create Block tool.",
+	"description": "A testimonial block with name, profession, quote and image.",
 	"example": {},
 	"supports": {
 		"html": false,

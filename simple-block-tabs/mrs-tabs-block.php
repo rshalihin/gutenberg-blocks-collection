@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       Mrs Tabs Block
- * Description:       Example block scaffolded with Create Block tool.
+ * Description:       A simple block that displays multiple tabs in a row.
  * Requires at least: 6.1
  * Requires PHP:      7.0
  * Version:           0.1.0

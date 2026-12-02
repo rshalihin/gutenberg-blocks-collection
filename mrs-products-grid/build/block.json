@@ -6,7 +6,7 @@
   "title": "MRS Products Grid",
   "category": "text",
   "icon": "cart",
-  "description": "A simple Gutenberg form widget.",
+  "description": "A WooCommerce products grid block with category filtering, sale badge, rating stars, price and add-to-cart button.",
   "example": {},
   "supports": {
     "html": false,

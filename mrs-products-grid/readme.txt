@@ -1,4 +1,4 @@
-=== Mrs Form ===
+=== MRS Products Grid ===
 Contributors:      The WordPress Contributors
 Tags:              block
 Tested up to:      6.1
@@ -6,7 +6,7 @@ Stable tag:        0.1.0
 License:           GPL-2.0-or-later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 
-Example block scaffolded with Create Block tool.
+A WooCommerce products grid block with category filtering, sale badge, rating stars, price and add-to-cart button.
 
 == Description ==
 

@@ -6,7 +6,7 @@
   "title": "Mrs Button",
   "category": "text",
   "icon": "button",
-  "description": "Example block scaffolded with Create Block tool.",
+  "description": "A button block with icon, link, typography, colour, border and shadow settings.",
   "example": {},
   "supports": {
     "html": false,
