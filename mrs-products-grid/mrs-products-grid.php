@@ -26,7 +26,7 @@ if ( ! function_exists( 'is_plugin_active_for_network' ) ) {
 
 // Determines whether the plugin is active for the entire network. If not call error notice.
 if ( ! is_plugin_active_for_network( 'woocommerce/woocommerce.php' ) && ! in_array( 'woocommerce/woocommerce.php', apply_filters( 'active_plugins', get_option( 'active_plugins' ) ), true ) ) {
-	add_action( 'admin_notices', 'error_admin_notice' );
+	add_action( 'admin_notices', 'mrs_products_grid_woocommerce_missing_notice' );
 }
 
 /**
@@ -171,7 +171,7 @@ function mrs_block_products_grid_rendering( $attributes ) {
 /**
  * WooCommerce not installed error message
  */
-function error_admin_notice() {
+function mrs_products_grid_woocommerce_missing_notice() {
 	$link    = esc_url(
 		add_query_arg(
 			array(
@@ -222,10 +222,10 @@ function mrs_products_grid_custom_text( $text ) {
  *
  * @see https://developer.wordpress.org/reference/functions/register_block_type/
  */
-function create_block_mrs_form_block_init() {
+function mrs_products_grid_block_init() {
 	register_block_type( __DIR__ . '/build', array( 'render_callback' => 'mrs_block_products_grid_rendering' ) );
 }
-add_action( 'init', 'create_block_mrs_form_block_init' );
+add_action( 'init', 'mrs_products_grid_block_init' );
 
 /**
  * Enqueue style.
